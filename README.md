@@ -61,7 +61,7 @@ Analyzed customer demographics and purchasing behavior to generate business insi
 
 ## Dashboard Preview
 
-![Dashboard](Dashboard_Screenshot.png)
+![Dashboard](<لقطة شاشة 2026-05-29 201756.png>)
 
 ---
 
@@ -128,7 +128,7 @@ Commute distance appears to influence purchasing behavior.
 
 ## Files Included
 
-* Excel Dashboard (.xlsm)
+* Excel Dashboard (`vba.xlsx`)
 * Business Insights Report (.docx)
 * Dashboard Screenshot
 * Project Documentation
